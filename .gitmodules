@@ -1,0 +1,3 @@
+[submodule "universal-humanizer"]
+	path = universal-humanizer
+	url = git@github.com:shfaray/universal-humanizer.git
