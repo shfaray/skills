@@ -2,8 +2,8 @@
 name: skill-routing
 description: |
   Always load this skill at the start of every session, before any other skill. It routes a request to the right skill and names the precedence patch to load first, so overlapping skills stop fighting.
-  Covers: commits, commit messages, branches, PRs, releases, history rewrites, Gradle audits/runs/wrapper upgrades, rewrites, humanizing, persuasive edits, commit or PR bodies, AGENTS.md and SKILL.md edits.
-  Триггеры: коммит, сообщение коммита, PR, ветка, rebase, gradle, проверь билд, humanize, очеловечь, перепиши, убедительнее.
+  Covers: commits, commit messages, branches, PRs, releases, history rewrites, Gradle audits/runs/wrapper upgrades, rewrites, humanizing, persuasive edits, commit or PR bodies, presentations and slide decks, AGENTS.md and SKILL.md edits.
+  Триггеры: коммит, сообщение коммита, PR, ветка, rebase, gradle, проверь билд, humanize, очеловечь, перепиши, убедительнее, слайды, презентация, pptx.
 ---
 
 # Skill routing
@@ -21,6 +21,8 @@ then one owner skill.
 - `text-precedence` — any rewrite, humanize, persuasive edit, commit/PR body or
   `AGENTS.md`/`SKILL.md` edit. Routes `universal-humanizer`, `hum-rhetoric`,
   `pr`, `git-commit`, `writing-for-agents`.
+- `slides-precedence` — any presentation, slide deck or `.pptx`/`.potx` work.
+  Routes `pptx`, `slides`, `baoyu-slide-deck`.
 
 ## Rules
 
