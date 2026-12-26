@@ -28,27 +28,23 @@ loadable by ID.
 
 ## Routing patches
 
-Several skills overlap on trigger phrases, so four small skills resolve the
+A few skills overlap on trigger phrases, so one small skill resolves the
 overlap without touching the originals:
 
-- `skill-routing` — entry point; names the patch for the request and forbids
-  loading a whole cluster.
-- `git-precedence` — commit, message, branch, PR, release, history rewrite.
-- `gradle-precedence` — audit vs run vs wrapper upgrade.
 - `text-precedence` — structure vs style, humanizer vs rhetoric, agent docs.
 
-The patches decide ownership; the routed skill still owns its detail. Keep the
-patches small and edit the originals only when a rule itself changes.
+The patch decides ownership; the routed skill still owns its detail. Keep the
+patch small and edit the originals only when a rule itself changes.
 
 ## Contents
 
 | Area | Skills |
 |---|---|
-| Git | `git-commit`, `commit-message-storyteller`, `git-conventions`, `git-workflow-and-versioning`, `git-advanced-workflows`, `pr` |
-| Gradle and Java | `gradle-run`, `gradle-best-practices`, `gradle-wrapper-upgrade`, `java-decompile` |
+| Git | `git-commit`, `pr` |
 | Text | `universal-humanizer`, `hum-rhetoric`, `writing-for-agents` |
-| Research and meta | `research`, `find-skills`, `pdf` |
-| Other | `handoff`, `retro`, `reverse-engineering` |
+| Documents | `docx`, `pdf`, `pptx` |
+| Research and meta | `research`, `find-skills` |
+| Other | `handoff`, `retro` |
 
 `handoff` and `retro` set `disable-model-invocation: true`, so the model never
 picks them on its own; invoke them by name.
