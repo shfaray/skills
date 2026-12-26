@@ -9,8 +9,6 @@ plus optional `references/` and `scripts/`.
 | Path | What it is |
 |---|---|
 | `<skill>/SKILL.md` | One skill, loaded by the model on demand |
-| `universal-humanizer/` | Submodule → `git@github.com:shfaray/universal-humanizer.git` |
-| `.gitmodules` | Submodule URL |
 
 ## Install
 
@@ -18,7 +16,7 @@ OpenCode discovers `~/.agents/skills` as a global compatibility source, so a
 clone placed there is picked up without extra config. On another machine:
 
 ```sh
-git clone --recurse-submodules git@github.com:shfaray/skills.git ~/.agents/skills
+git clone git@github.com:shfaray/skills.git ~/.agents/skills
 ```
 
 Skills load on demand. At each step the model sees only the ID, name and
@@ -31,7 +29,7 @@ loadable by ID.
 | Area | Skills |
 |---|---|
 | Git | `git-commit`, `pr` |
-| Text | `universal-humanizer`, `hum-rhetoric`, `writing-for-agents` |
+| Text | `humanizer`, `humanizer-ru`, `hum-rhetoric`, `writing-for-agents` |
 | Documents | `docx`, `pdf`, `pptx` |
 | Research and meta | `research`, `find-skills` |
 | Other | `handoff`, `retro` |
@@ -53,11 +51,3 @@ it, then commit.
    loading the skill.
 3. Add the skill to the table above if it belongs to a cluster.
 4. Commit.
-
-## Updating the submodule
-
-```sh
-git submodule update --remote universal-humanizer
-git add universal-humanizer
-git commit -m "chore: bump universal-humanizer"
-```

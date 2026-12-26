@@ -1,0 +1,5 @@
+interface:
+  display_name: "Humanizer RU"
+  short_description: "Очеловечить русский текст и убрать нейрослоп"
+policy:
+  allow_implicit_invocation: true
