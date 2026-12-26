@@ -12,8 +12,21 @@ plus optional `references/` and `scripts/`.
 
 ## Install
 
-OpenCode discovers `~/.agents/skills` as a global compatibility source, so a
-clone placed there is picked up without extra config. On another machine:
+OpenCode discovers `~/.agents/skills` as a global compatibility source. Install
+every skill from its original repository with `npx skills` (this also records
+the source, so `npx skills update -g` keeps them current):
+
+```sh
+npx skills add anthropics/skills -g -y --skill docx pdf pptx
+npx skills add blader/humanizer -g -y --skill humanizer
+npx skills add ilyautov/humanizer-ru -g -y --skill humanizer-ru
+npx skills add github/awesome-copilot -g -y --skill git-commit
+npx skills add mattpocock/skills -g -y --skill pr research retro handoff writing-for-agents
+npx skills add vercel-labs/skills -g -y --skill find-skills
+npx skills add asgard-ai-platform/skills -g -y --skill hum-rhetoric
+```
+
+To get the curated copies from this repo instead:
 
 ```sh
 git clone git@github.com:shfaray/skills.git ~/.agents/skills
@@ -46,7 +59,7 @@ it, then commit.
 
 ## Adding a skill
 
-1. Create `skills/<id>/SKILL.md`.
+1. Create `<id>/SKILL.md`.
 2. Write a specific `description`. It is the only text the model sees before
    loading the skill.
 3. Add the skill to the table above if it belongs to a cluster.
