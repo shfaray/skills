@@ -26,16 +26,6 @@ description, then loads one with the `skill` tool. To hide a skill from that
 list, set `metadata.opencode/autoinvoke: false` in its frontmatter; it stays
 loadable by ID.
 
-## Routing patches
-
-A few skills overlap on trigger phrases, so one small skill resolves the
-overlap without touching the originals:
-
-- `text-precedence` — structure vs style, humanizer vs rhetoric, agent docs.
-
-The patch decides ownership; the routed skill still owns its detail. Keep the
-patch small and edit the originals only when a rule itself changes.
-
 ## Contents
 
 | Area | Skills |
